@@ -11,16 +11,23 @@ on:
     # Départ visé 11h07, avec un secours à 11h37. Les deux saisons sont programmées ;
     # le step "Gate" écarte les départs hors de la plage 11h00–13h30 Paris, et la
     # concurrency empêche deux boucles en parallèle.
-    - cron: "57 1 * * 1-5"    # 11h07 Paris (été)
-    - cron: "17 2 * * 1-5"   # secours 11h37 (été)
-    - cron: "57 2 * * 1-5"   # 11h07 Paris (hiver) / 12h07 en été : dernier secours
-    - cron: "17 3 * * 1-5"
-    - cron: "57 3 * * 1-5"    # 11h07 Paris (été)
-    - cron: "17 4 * * 1-5"   # secours 11h37 (été)
-    - cron: "57 4 * * 1-5"    # 11h07 Paris (été)
+    #- cron: "57 1 * * 1-5"    # 11h07 Paris (été)
+    #- cron: "17 2 * * 1-5"   # secours 11h37 (été)
+    #- cron: "57 2 * * 1-5"   # 11h07 Paris (hiver) / 12h07 en été : dernier secours
+    #- cron: "17 3 * * 1-5"
+    #- cron: "57 3 * * 1-5"    # 11h07 Paris (été)
+    #- cron: "17 4 * * 1-5"   # secours 11h37 (été)
+    #- cron: "57 4 * * 1-5"    # 11h07 Paris (été)
     #- cron: "37 9 * * 1-5"   # secours 11h37 (été)
     #- cron: "7 10 * * 1-5"   # 11h07 Paris (hiver) / 12h07 en été : dernier secours
     #- cron: "37 10 * * 1-5"  # secours 11h37 (hiver) / 12h37 en été
+    - cron: "57 9 * * 1-5"    # 11h07 Paris (été)
+    - cron: "17 10 * * 1-5"   # secours 11h37 (été)
+    - cron: "57 10 * * 1-5"   # 11h07 Paris (hiver) / 12h07 en été : dernier secours
+    - cron: "17 11 * * 1-5"
+    - cron: "57 11 * * 1-5"    # 11h07 Paris (été)
+    - cron: "17 12 * * 1-5"   # secours 11h37 (été)
+    - cron: "57 12 * * 1-5"
 
   workflow_dispatch:
     inputs:
